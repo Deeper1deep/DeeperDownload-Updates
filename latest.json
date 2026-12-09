@@ -1,8 +1,8 @@
 {
-  "versionName": "1.6.0",
-  "versionCode": 160,
-  "apkUrl": "https://github.com/Deeper1deep/DeeperDownload-Updates/releases/download/v1.6.0/DeeperDownload-1.6.0.apk",
-  "sha256": "38940a45a49f822811e2464e25c4edc04d968debe53960fc150ca1c3d135a553",
-  "sizeBytes": 72057610,
+  "versionName": "1.6.1",
+  "versionCode": 161,
+  "apkUrl": "https://github.com/Deeper1deep/DeeperDownload-Updates/releases/download/v1.6.1/DeeperDownload-1.6.1.apk",
+  "sha256": "9e134ec898869f107fb6509ecb7e57c2ad7cb928103617010e8f94bab323c734",
+  "sizeBytes": 72055806,
   "signingCertSha256": "19af7a0aabe15366d30a7c6322a4e6aebf3a6b9cab21c847da54eeae38bb5794"
 }
